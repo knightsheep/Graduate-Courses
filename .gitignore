@@ -1,0 +1,9 @@
+# 系统和编辑器生成的本地文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Office 临时文件
+~$*
